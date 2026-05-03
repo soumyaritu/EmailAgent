@@ -1,0 +1,9 @@
+# Virtual environments
+.venv/
+
+# VS Code settings
+.vscode/
+
+# Environment variables
+.env
+**/.env
